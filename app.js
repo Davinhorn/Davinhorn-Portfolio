@@ -655,9 +655,9 @@ const categoryData = {
   uxui: {
     title: "UX/UI Design",
     projects: [
-      { num: "01", tag: "FOOD & MEMBERSHIP", title: "Basement Club", desc: "Food ordering website with membership system and more. Collaborative work.", url: "https://basementclubpp.com", thumb: "assets/images/basementclubweb.png", tags: ["Food Ordering", "Membership System", "Collaborative Work"] },
-      { num: "02", tag: "TRAVEL AGENCY", title: "Chantrea Travel", desc: "Travel agency website. Created and developed independently.", url: "https://chantreatravel.com", thumb: "assets/images/chantreaweb.png", tags: ["Travel Agency", "Solo Project", "Web Design"] },
-      { num: "03", tag: "LIFESTYLE COACHING", title: "Echtventure", desc: "Website for lifestyle coaching. Collaborative work.", url: "https://echtventure.com", thumb: "assets/images/echtweb.png", tags: ["Lifestyle Coaching", "Collaborative Work", "Web Design"] }
+      { num: "01", tag: "FOOD & MEMBERSHIP", title: "Basement Club", desc: "Food ordering website with membership system and more. Collaborative work.", url: "https://basementclubpp.com", thumb: "assets/images/basementclubweb.webp", tags: ["Food Ordering", "Membership System", "Collaborative Work"] },
+      { num: "02", tag: "TRAVEL AGENCY", title: "Chantrea Travel", desc: "Travel agency website. Created and developed independently.", url: "https://chantreatravel.com", thumb: "assets/images/chantreaweb.webp", tags: ["Travel Agency", "Solo Project", "Web Design"] },
+      { num: "03", tag: "LIFESTYLE COACHING", title: "Echtventure", desc: "Website for lifestyle coaching. Collaborative work.", url: "https://echtventure.com", thumb: "assets/images/echtweb.webp", tags: ["Lifestyle Coaching", "Collaborative Work", "Web Design"] }
     ]
   },
   branding: {
@@ -1478,28 +1478,28 @@ function initMinimalistVideoPlayer() {
    GRAPHIC DESIGN BENTO GALLERY & ADMIN MANAGEMENT CONTROLLER
    ========================================================================== */
 const DEFAULT_GRAPHIC_DESIGN_ITEMS = [
-  { id: "gd_1", title: "Streetwear Artboard 01", url: "assets/graphicdesign/Artboard 1.png", span: "tall" },
-  { id: "gd_2", title: "Streetwear Artboard 02", url: "assets/graphicdesign/Artboard 2.png", span: "wide" },
-  { id: "gd_3", title: "BAC Cap Mockup", url: "assets/graphicdesign/BAC_B-CAP-MOCKUP.png", span: "large" },
-  { id: "gd_4", title: "BAC Friday Fun Poster", url: "assets/graphicdesign/BAC_FRIDAYFUN-POSTERv2.png", span: "normal" },
-  { id: "gd_5", title: "Chery Ladies Notice", url: "assets/graphicdesign/CHR_LADIES-NOTICEv2.png", span: "tall" },
-  { id: "gd_6", title: "Chery Ladies Red Poster", url: "assets/graphicdesign/CHR_LADIES-RED38x53cm-v2.png", span: "wide" },
-  { id: "gd_7", title: "ORS Internship Poster", url: "assets/graphicdesign/ORS_INTERNSHIP-POSTER.png", span: "normal" },
-  { id: "gd_8", title: "Chery iCar V23 Shirt Mockup", url: "assets/graphicdesign/SHIRT-DESIGN-COMPILATION (4)-1.png", span: "tall" },
-  { id: "gd_9", title: "Chery Starry Night Shirt Mockup", url: "assets/graphicdesign/SHIRT-DESIGN-COMPILATION (4)-2.png", span: "tall" },
-  { id: "gd_10", title: "Origins Crew Shirt Mockup", url: "assets/graphicdesign/SHIRT-DESIGN-COMPILATION (4)-3.png", span: "tall" },
-  { id: "gd_11", title: "YNext Creative Shirt Mockup", url: "assets/graphicdesign/SHIRT-DESIGN-COMPILATION (4)-5.png", span: "tall" },
-  { id: "gd_12", title: "Hyundai Staria Shirt Mockup", url: "assets/graphicdesign/SHIRT-DESIGN-COMPILATION (4)-8.png", span: "tall" },
-  { id: "gd_13", title: "iCAR Born To Play Graphic", url: "assets/graphicdesign/Asset 1@4x.png", span: "normal" },
-  { id: "gd_14", title: "Basement Club Permission Notice", url: "assets/graphicdesign/BAC_ASKPERMISSIONv2-A5 (2).png", span: "tall" },
-  { id: "gd_15", title: "Basement Club Paper Bag Mockup", url: "assets/graphicdesign/BAC_SMALLPAPERBAG-MOCKUP.png", span: "wide" },
-  { id: "gd_16", title: "Basement Club Sticker Pack", url: "assets/graphicdesign/BAC_STICKER-PACK.png", span: "wide" },
-  { id: "gd_17", title: "Basement Club Table Stickers", url: "assets/graphicdesign/BAC_TABLESTICKER-A4SIZE.png", span: "tall" },
-  { id: "gd_18", title: "Chery iCAUR V23 Sold Out Poster", url: "assets/graphicdesign/CHR_V23-SOLDOUT-1v2 (2).png", span: "normal" },
-  { id: "gd_19", title: "MR. JJAJANG Behind Counter Mockup", url: "assets/graphicdesign/MJJ_LOGO_BEHIND-COUNTER (16).png", span: "wide" },
-  { id: "gd_20", title: "MR. JJAJANG Exterior Signage Mockup", url: "assets/graphicdesign/MJJ_LOGO_EXTERIOR (17).png", span: "wide" },
-  { id: "gd_21", title: "MR. JJAJANG Brand Logo", url: "assets/graphicdesign/mr.jjajang logo1.png", span: "wide" },
-  { id: "gd_22", title: "MR. JJAJANG Mascot Badge", url: "assets/graphicdesign/mr.jjajang logo2.png", span: "tall" }
+  { id: "gd_1", title: "Streetwear Artboard 01", url: "assets/graphicdesign/Artboard 1.webp", span: "tall" },
+  { id: "gd_2", title: "Streetwear Artboard 02", url: "assets/graphicdesign/Artboard 2.webp", span: "wide" },
+  { id: "gd_3", title: "BAC Cap Mockup", url: "assets/graphicdesign/BAC_B-CAP-MOCKUP.webp", span: "large" },
+  { id: "gd_4", title: "BAC Friday Fun Poster", url: "assets/graphicdesign/BAC_FRIDAYFUN-POSTERv2.webp", span: "normal" },
+  { id: "gd_5", title: "Chery Ladies Notice", url: "assets/graphicdesign/CHR_LADIES-NOTICEv2.webp", span: "tall" },
+  { id: "gd_6", title: "Chery Ladies Red Poster", url: "assets/graphicdesign/CHR_LADIES-RED38x53cm-v2.webp", span: "wide" },
+  { id: "gd_7", title: "ORS Internship Poster", url: "assets/graphicdesign/ORS_INTERNSHIP-POSTER.webp", span: "normal" },
+  { id: "gd_8", title: "Chery iCar V23 Shirt Mockup", url: "assets/graphicdesign/SHIRT-DESIGN-COMPILATION (4)-1.webp", span: "tall" },
+  { id: "gd_9", title: "Chery Starry Night Shirt Mockup", url: "assets/graphicdesign/SHIRT-DESIGN-COMPILATION (4)-2.webp", span: "tall" },
+  { id: "gd_10", title: "Origins Crew Shirt Mockup", url: "assets/graphicdesign/SHIRT-DESIGN-COMPILATION (4)-3.webp", span: "tall" },
+  { id: "gd_11", title: "YNext Creative Shirt Mockup", url: "assets/graphicdesign/SHIRT-DESIGN-COMPILATION (4)-5.webp", span: "tall" },
+  { id: "gd_12", title: "Hyundai Staria Shirt Mockup", url: "assets/graphicdesign/SHIRT-DESIGN-COMPILATION (4)-8.webp", span: "tall" },
+  { id: "gd_13", title: "iCAR Born To Play Graphic", url: "assets/graphicdesign/Asset 1@4x.webp", span: "normal" },
+  { id: "gd_14", title: "Basement Club Permission Notice", url: "assets/graphicdesign/BAC_ASKPERMISSIONv2-A5 (2).webp", span: "tall" },
+  { id: "gd_15", title: "Basement Club Paper Bag Mockup", url: "assets/graphicdesign/BAC_SMALLPAPERBAG-MOCKUP.webp", span: "wide" },
+  { id: "gd_16", title: "Basement Club Sticker Pack", url: "assets/graphicdesign/BAC_STICKER-PACK.webp", span: "wide" },
+  { id: "gd_17", title: "Basement Club Table Stickers", url: "assets/graphicdesign/BAC_TABLESTICKER-A4SIZE.webp", span: "tall" },
+  { id: "gd_18", title: "Chery iCAUR V23 Sold Out Poster", url: "assets/graphicdesign/CHR_V23-SOLDOUT-1v2 (2).webp", span: "normal" },
+  { id: "gd_19", title: "MR. JJAJANG Behind Counter Mockup", url: "assets/graphicdesign/MJJ_LOGO_BEHIND-COUNTER (16).webp", span: "wide" },
+  { id: "gd_20", title: "MR. JJAJANG Exterior Signage Mockup", url: "assets/graphicdesign/MJJ_LOGO_EXTERIOR (17).webp", span: "wide" },
+  { id: "gd_21", title: "MR. JJAJANG Brand Logo", url: "assets/graphicdesign/mr.jjajang logo1.webp", span: "wide" },
+  { id: "gd_22", title: "MR. JJAJANG Mascot Badge", url: "assets/graphicdesign/mr.jjajang logo2.webp", span: "tall" }
 ];
 
 function getGraphicDesignItems() {
@@ -1507,6 +1507,14 @@ function getGraphicDesignItems() {
     const saved = localStorage.getItem('davinhorn_graphicdesign_items');
     if (saved) {
       const parsed = JSON.parse(saved);
+      if (Array.isArray(parsed)) {
+        // Gallery images moved from PNG to WebP; update paths saved by earlier visits
+        parsed.forEach(i => {
+          if (i.url && i.url.startsWith('assets/graphicdesign/')) {
+            i.url = i.url.replace(/\.png$/, '.webp');
+          }
+        });
+      }
       if (Array.isArray(parsed) && parsed.length > 0) {
         // Automatically sync any newly added default items that aren't yet in saved items
         const existingUrls = new Set(parsed.map(i => i.url));
